@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ไข่ปลาทะเลน้อย - พัทลุง</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Sarabun', sans-serif;
+      background-color: #e0f7fa; /* ฟ้าอ่อน */
+      color: #4e342e; /* น้ำตาลเข้ม */
+    }
+
+    header {
+      background-color: #b2dfdb; /* ฟ้าอ่อนแบบ teal */
+      padding: 20px;
+      text-align: center;
+      color: #3e2723;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    .content {
+      padding: 20px;
+    }
+
+    .info-box {
+      background-color: #fbe9e7; /* น้ำตาลอ่อน */
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .btn {
+      margin-top: 20px;
+      background-color: #80cbc4;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #4db6ac;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    footer {
+      background-color: #bcaAA4;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+      color: #3e2723;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ไข่ปลาทะเลน้อย</h1>
+    <p>ของดีจังหวัดพัทลุง</p>
+  </header>
+
+  <div class="content">
+    <div class="info-box">
+      <h2>เกี่ยวกับไข่ปลาทะเลน้อย</h2>
+      <p>
+        ไข่ปลาทะเลน้อย คือวัตถุดิบพื้นบ้านจากทะเลน้อย จังหวัดพัทลุง ที่มีรสชาติอร่อย
+        นิยมนำไปทำอาหารพื้นบ้าน เช่น ไข่ปลาทอดกระเทียม หรือยำไข่ปลา
+      </p>
+
+      <button class="btn" onclick="toggleMoreInfo()">ดูเพิ่มเติม</button>
+
+      <div id="moreInfo" class="hidden">
+        <p>
+          ทะเลน้อย เป็นพื้นที่ชุ่มน้ำที่อุดมสมบูรณ์ ตั้งอยู่ในจังหวัดพัทลุง
+          ไข่ปลาที่จับได้มักมาจากปลาน้ำจืดและปลาน้ำกร่อย มีลักษณะเหนียว นุ่ม
+          และอุดมไปด้วยโปรตีน เหมาะสำหรับการนำไปประกอบอาหารที่หลากหลาย
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 แหล่งเรียนรู้ไข่ปลาทะเลน้อย | จังหวัดพัทลุง
+  </footer>
+
+  <script>
+    function toggleMoreInfo() {
+      const moreInfo = document.getElementById('moreInfo');
+      moreInfo.classList.toggle('hidden');
+    }
+  </script>
+
+</body>
+</html>
